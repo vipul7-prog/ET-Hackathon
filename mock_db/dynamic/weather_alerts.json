@@ -1,0 +1,69 @@
+[
+  {
+    "id": "wx_001",
+    "type": "typhoon",
+    "name": "Typhoon Gaemi",
+    "category": 4,
+    "severity": "critical",
+    "coordinates": [118.50, 18.20],
+    "radius_km": 450,
+    "wind_speed_mph": 150,
+    "movement_direction": "NW",
+    "movement_speed_mph": 14,
+    "status": "active",
+    "started_at": "2026-07-18T00:00:00Z",
+    "forecast_end": "2026-07-25T00:00:00Z",
+    "forecast_track": [
+      { "timestamp": "2026-07-21T00:00:00Z", "coordinates": [118.50, 18.20] },
+      { "timestamp": "2026-07-22T00:00:00Z", "coordinates": [117.00, 20.50] },
+      { "timestamp": "2026-07-23T00:00:00Z", "coordinates": [115.50, 23.00] },
+      { "timestamp": "2026-07-24T00:00:00Z", "coordinates": [114.00, 25.50] }
+    ],
+    "affected_routes": ["rt_007"],
+    "affected_ports": ["port_shanghai"],
+    "risk_contribution": 35
+  },
+  {
+    "id": "wx_002",
+    "type": "tropical_depression",
+    "name": "Arabian Sea Depression",
+    "category": null,
+    "severity": "medium",
+    "coordinates": [62.00, 16.00],
+    "radius_km": 250,
+    "wind_speed_mph": 45,
+    "movement_direction": "NE",
+    "movement_speed_mph": 8,
+    "status": "developing",
+    "started_at": "2026-07-20T12:00:00Z",
+    "forecast_end": "2026-07-27T00:00:00Z",
+    "forecast_track": [
+      { "timestamp": "2026-07-21T00:00:00Z", "coordinates": [62.00, 16.00] },
+      { "timestamp": "2026-07-22T00:00:00Z", "coordinates": [63.50, 17.20] },
+      { "timestamp": "2026-07-23T00:00:00Z", "coordinates": [65.00, 18.50] },
+      { "timestamp": "2026-07-24T00:00:00Z", "coordinates": [67.00, 19.80] }
+    ],
+    "affected_routes": ["rt_008"],
+    "affected_ports": ["port_mumbai"],
+    "risk_contribution": 15
+  },
+  {
+    "id": "wx_003",
+    "type": "hurricane",
+    "name": "Hurricane Season Watch — Gulf of Mexico",
+    "category": null,
+    "severity": "low",
+    "coordinates": [-88.00, 25.00],
+    "radius_km": 600,
+    "wind_speed_mph": 0,
+    "movement_direction": null,
+    "movement_speed_mph": 0,
+    "status": "monitoring",
+    "started_at": "2026-07-15T00:00:00Z",
+    "forecast_end": "2026-11-30T00:00:00Z",
+    "forecast_track": [],
+    "affected_routes": ["rt_004"],
+    "affected_ports": ["port_houston"],
+    "risk_contribution": 5
+  }
+]

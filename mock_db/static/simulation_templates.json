@@ -1,0 +1,110 @@
+[
+  {
+    "id": "stmpl_001",
+    "name": "Strait of Hormuz Blockade",
+    "description": "Iran closes the Strait of Hormuz, blocking 21% of global oil transit.",
+    "scenario_type": "route_closure",
+    "target_id": "port_ras_tanura",
+    "affected_ports": ["port_ras_tanura", "port_fujairah"],
+    "affected_suppliers": ["sup_002", "sup_006", "sup_007"],
+    "duration_days": 30,
+    "severity": "critical",
+    "estimated_capacity_loss_pct": 18.5,
+    "estimated_price_impact_usd": 12.00,
+    "category": "geopolitical",
+    "parameters": [
+      { "name": "Duration (Days)", "type": "number", "default": 30 },
+      { "name": "Blockade Severity (%)", "type": "number", "default": 100 }
+    ]
+  },
+  {
+    "id": "stmpl_002",
+    "name": "Suez Canal Obstruction",
+    "description": "A mega-container vessel runs aground, blocking the Suez Canal for 2 weeks.",
+    "scenario_type": "route_closure",
+    "target_id": "port_rotterdam",
+    "affected_ports": ["port_rotterdam", "port_ras_tanura"],
+    "affected_suppliers": ["sup_002", "sup_008"],
+    "duration_days": 14,
+    "severity": "high",
+    "estimated_capacity_loss_pct": 9.2,
+    "estimated_price_impact_usd": 6.50,
+    "category": "infrastructure",
+    "parameters": [
+      { "name": "Duration (Days)", "type": "number", "default": 14 },
+      { "name": "Traffic Delay Factor", "type": "number", "default": 2.5 }
+    ]
+  },
+  {
+    "id": "stmpl_003",
+    "name": "Category 5 Hurricane — Gulf of Mexico",
+    "description": "A major hurricane makes landfall on the US Gulf Coast, shutting down offshore platforms.",
+    "scenario_type": "weather_event",
+    "target_id": "port_houston",
+    "affected_ports": ["port_houston"],
+    "affected_suppliers": ["sup_001"],
+    "duration_days": 10,
+    "severity": "high",
+    "estimated_capacity_loss_pct": 7.8,
+    "estimated_price_impact_usd": 4.20,
+    "category": "weather",
+    "parameters": [
+      { "name": "Duration (Days)", "type": "number", "default": 10 },
+      { "name": "Platform Damage (%)", "type": "number", "default": 25 }
+    ]
+  },
+  {
+    "id": "stmpl_004",
+    "name": "Nigeria Pipeline Sabotage",
+    "description": "Militant group attacks major crude pipeline in the Niger Delta.",
+    "scenario_type": "supplier_disruption",
+    "target_id": "sup_004",
+    "affected_ports": ["port_lagos"],
+    "affected_suppliers": ["sup_004"],
+    "duration_days": 21,
+    "severity": "medium",
+    "estimated_capacity_loss_pct": 4.1,
+    "estimated_price_impact_usd": 2.30,
+    "category": "geopolitical",
+    "parameters": [
+      { "name": "Repair Time (Days)", "type": "number", "default": 21 },
+      { "name": "Spill Volume (bbl)", "type": "number", "default": 50000 }
+    ]
+  },
+  {
+    "id": "stmpl_005",
+    "name": "Shanghai Port Cyber Attack",
+    "description": "Ransomware attack disables port logistics systems at Shanghai.",
+    "scenario_type": "port_closure",
+    "target_id": "port_shanghai",
+    "affected_ports": ["port_shanghai"],
+    "affected_suppliers": [],
+    "duration_days": 7,
+    "severity": "high",
+    "estimated_capacity_loss_pct": 5.5,
+    "estimated_price_impact_usd": 3.80,
+    "category": "cyber",
+    "parameters": [
+      { "name": "Downtime (Days)", "type": "number", "default": 7 },
+      { "name": "Data Recovery (%)", "type": "number", "default": 80 }
+    ]
+  },
+  {
+    "id": "stmpl_006",
+    "name": "OPEC+ Production Cut",
+    "description": "OPEC+ announces surprise 2M bpd production cut effective immediately.",
+    "scenario_type": "market_event",
+    "target_id": "sup_002",
+    "affected_ports": ["port_ras_tanura", "port_fujairah"],
+    "affected_suppliers": ["sup_002", "sup_006"],
+    "duration_days": 90,
+    "severity": "critical",
+    "estimated_capacity_loss_pct": 15.0,
+    "estimated_price_impact_usd": 18.50,
+    "category": "market",
+    "parameters": [
+      { "name": "Cut Volume (M bpd)", "type": "number", "default": 2.0 },
+      { "name": "Duration (Days)", "type": "number", "default": 90 }
+    ]
+  }
+]

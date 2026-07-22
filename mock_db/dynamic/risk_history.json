@@ -1,0 +1,19 @@
+[
+  { "date": "2026-07-01", "overall": 52, "political": 48, "weather": 15, "shipping": 35, "supplier": 20, "market": 45 },
+  { "date": "2026-07-02", "overall": 53, "political": 50, "weather": 15, "shipping": 34, "supplier": 20, "market": 46 },
+  { "date": "2026-07-03", "overall": 54, "political": 50, "weather": 18, "shipping": 36, "supplier": 22, "market": 48 },
+  { "date": "2026-07-04", "overall": 53, "political": 50, "weather": 16, "shipping": 35, "supplier": 22, "market": 47 },
+  { "date": "2026-07-07", "overall": 55, "political": 52, "weather": 18, "shipping": 38, "supplier": 24, "market": 50 },
+  { "date": "2026-07-08", "overall": 57, "political": 55, "weather": 20, "shipping": 40, "supplier": 24, "market": 52 },
+  { "date": "2026-07-09", "overall": 58, "political": 55, "weather": 22, "shipping": 42, "supplier": 25, "market": 54 },
+  { "date": "2026-07-10", "overall": 60, "political": 58, "weather": 25, "shipping": 42, "supplier": 28, "market": 56 },
+  { "date": "2026-07-11", "overall": 61, "political": 58, "weather": 28, "shipping": 44, "supplier": 30, "market": 58 },
+  { "date": "2026-07-14", "overall": 63, "political": 60, "weather": 30, "shipping": 46, "supplier": 32, "market": 62 },
+  { "date": "2026-07-15", "overall": 62, "political": 60, "weather": 32, "shipping": 45, "supplier": 30, "market": 60 },
+  { "date": "2026-07-16", "overall": 64, "political": 62, "weather": 35, "shipping": 48, "supplier": 32, "market": 58 },
+  { "date": "2026-07-17", "overall": 65, "political": 62, "weather": 40, "shipping": 50, "supplier": 35, "market": 60 },
+  { "date": "2026-07-18", "overall": 67, "political": 65, "weather": 55, "shipping": 52, "supplier": 38, "market": 62 },
+  { "date": "2026-07-19", "overall": 66, "political": 65, "weather": 58, "shipping": 50, "supplier": 40, "market": 60 },
+  { "date": "2026-07-20", "overall": 68, "political": 68, "weather": 62, "shipping": 55, "supplier": 42, "market": 58 },
+  { "date": "2026-07-21", "overall": 72, "political": 70, "weather": 68, "shipping": 58, "supplier": 45, "market": 62 }
+]

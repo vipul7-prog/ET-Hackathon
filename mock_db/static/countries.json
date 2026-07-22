@@ -1,0 +1,112 @@
+[
+  {
+    "id": "country_us",
+    "name": "United States",
+    "code": "US",
+    "region": "North America",
+    "coordinates": [-98.58, 39.83],
+    "risk_level": "low",
+    "is_sanctioned": false,
+    "oil_production_bpd": 12900000,
+    "oil_consumption_bpd": 20000000
+  },
+  {
+    "id": "country_sa",
+    "name": "Saudi Arabia",
+    "code": "SA",
+    "region": "Middle East",
+    "coordinates": [45.08, 23.88],
+    "risk_level": "medium",
+    "is_sanctioned": false,
+    "oil_production_bpd": 10500000,
+    "oil_consumption_bpd": 3700000
+  },
+  {
+    "id": "country_ru",
+    "name": "Russia",
+    "code": "RU",
+    "region": "Europe/Asia",
+    "coordinates": [105.32, 61.52],
+    "risk_level": "high",
+    "is_sanctioned": true,
+    "oil_production_bpd": 9500000,
+    "oil_consumption_bpd": 3600000
+  },
+  {
+    "id": "country_cn",
+    "name": "China",
+    "code": "CN",
+    "region": "Asia Pacific",
+    "coordinates": [104.19, 35.86],
+    "risk_level": "medium",
+    "is_sanctioned": false,
+    "oil_production_bpd": 4000000,
+    "oil_consumption_bpd": 15400000
+  },
+  {
+    "id": "country_ae",
+    "name": "United Arab Emirates",
+    "code": "AE",
+    "region": "Middle East",
+    "coordinates": [53.85, 23.42],
+    "risk_level": "low",
+    "is_sanctioned": false,
+    "oil_production_bpd": 3200000,
+    "oil_consumption_bpd": 900000
+  },
+  {
+    "id": "country_ng",
+    "name": "Nigeria",
+    "code": "NG",
+    "region": "Africa",
+    "coordinates": [8.68, 9.08],
+    "risk_level": "high",
+    "is_sanctioned": false,
+    "oil_production_bpd": 1500000,
+    "oil_consumption_bpd": 450000
+  },
+  {
+    "id": "country_br",
+    "name": "Brazil",
+    "code": "BR",
+    "region": "South America",
+    "coordinates": [-51.93, -14.24],
+    "risk_level": "low",
+    "is_sanctioned": false,
+    "oil_production_bpd": 3100000,
+    "oil_consumption_bpd": 2400000
+  },
+  {
+    "id": "country_no",
+    "name": "Norway",
+    "code": "NO",
+    "region": "Europe",
+    "coordinates": [8.47, 60.47],
+    "risk_level": "low",
+    "is_sanctioned": false,
+    "oil_production_bpd": 1800000,
+    "oil_consumption_bpd": 220000
+  },
+  {
+    "id": "country_iq",
+    "name": "Iraq",
+    "code": "IQ",
+    "region": "Middle East",
+    "coordinates": [43.68, 33.22],
+    "risk_level": "high",
+    "is_sanctioned": false,
+    "oil_production_bpd": 4500000,
+    "oil_consumption_bpd": 800000
+  },
+  {
+    "id": "country_in",
+    "name": "India",
+    "code": "IN",
+    "region": "Asia Pacific",
+    "coordinates": [78.96, 20.59],
+    "risk_level": "low",
+    "is_sanctioned": false,
+    "oil_production_bpd": 770000,
+    "oil_consumption_bpd": 5000000
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "alert_001",
+    "level": "critical",
+    "category": "inventory",
+    "title": "Critical Inventory — Mumbai",
+    "message": "Jawaharlal Nehru Port crude inventory has dropped to 6 days of supply, below the 10-day safety threshold. Immediate procurement action required.",
+    "related_entity_id": "inv_005",
+    "timestamp": "2026-07-21T05:30:00Z",
+    "is_read": false,
+    "action_required": true
+  },
+  {
+    "id": "alert_002",
+    "level": "critical",
+    "category": "weather",
+    "title": "Typhoon Gaemi — Route Impact",
+    "message": "Typhoon Gaemi is projected to cross the Singapore-Shanghai shipping lane within 48 hours. MT Pacific Harmony (ship_007) is in the impact zone.",
+    "related_entity_id": "evt_001",
+    "timestamp": "2026-07-21T04:00:00Z",
+    "is_read": false,
+    "action_required": true
+  },
+  {
+    "id": "alert_003",
+    "level": "high",
+    "category": "shipping",
+    "title": "Vessel Delayed — MT Lagos Star",
+    "message": "MT Lagos Star is now 5 days behind schedule on the West Africa-Europe route due to piracy-related rerouting.",
+    "related_entity_id": "ship_005",
+    "timestamp": "2026-07-20T18:00:00Z",
+    "is_read": true,
+    "action_required": false
+  },
+  {
+    "id": "alert_004",
+    "level": "high",
+    "category": "geopolitical",
+    "title": "Vessel Anchored — Sanctions Risk",
+    "message": "MT Siberian Dawn has been anchored near Novorossiysk for 16 days. Cargo remains undelivered due to sanctions-related insurance complications.",
+    "related_entity_id": "ship_006",
+    "timestamp": "2026-07-20T12:00:00Z",
+    "is_read": true,
+    "action_required": true
+  },
+  {
+    "id": "alert_005",
+    "level": "medium",
+    "category": "infrastructure",
+    "title": "Rotterdam Port Strike",
+    "message": "48-hour port workers strike at Rotterdam has begun. Discharge operations suspended until July 22.",
+    "related_entity_id": "evt_004",
+    "timestamp": "2026-07-20T06:00:00Z",
+    "is_read": false,
+    "action_required": false
+  },
+  {
+    "id": "alert_006",
+    "level": "medium",
+    "category": "market",
+    "title": "Oil Price Volatility Alert",
+    "message": "Brent crude volatility index has risen to 28.4, above the 25-point alert threshold. Geopolitical tensions driving uncertainty.",
+    "related_entity_id": null,
+    "timestamp": "2026-07-21T03:00:00Z",
+    "is_read": false,
+    "action_required": false
+  },
+  {
+    "id": "alert_007",
+    "level": "low",
+    "category": "supplier",
+    "title": "Supplier Output Reduction — Lagos EP",
+    "message": "Lagos Energy Partners has reduced daily output from 60,000 to 42,000 bbl due to pipeline maintenance.",
+    "related_entity_id": "sup_004",
+    "timestamp": "2026-07-19T10:00:00Z",
+    "is_read": true,
+    "action_required": false
+  }
+]

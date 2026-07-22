@@ -1,0 +1,74 @@
+[
+  {
+    "id": "inv_001",
+    "location": "port_houston",
+    "product_type": "crude",
+    "capacity_bbl": 5000000,
+    "current_stock_bbl": 3200000,
+    "utilization_pct": 64.0,
+    "days_of_supply": 18,
+    "reorder_threshold_bbl": 1500000,
+    "status": "normal",
+    "last_updated": "2026-07-21T06:00:00Z"
+  },
+  {
+    "id": "inv_002",
+    "location": "port_rotterdam",
+    "product_type": "crude",
+    "capacity_bbl": 8000000,
+    "current_stock_bbl": 5800000,
+    "utilization_pct": 72.5,
+    "days_of_supply": 22,
+    "reorder_threshold_bbl": 2500000,
+    "status": "normal",
+    "last_updated": "2026-07-21T06:00:00Z"
+  },
+  {
+    "id": "inv_003",
+    "location": "port_shanghai",
+    "product_type": "crude",
+    "capacity_bbl": 10000000,
+    "current_stock_bbl": 4100000,
+    "utilization_pct": 41.0,
+    "days_of_supply": 9,
+    "reorder_threshold_bbl": 4000000,
+    "status": "low",
+    "last_updated": "2026-07-21T06:00:00Z"
+  },
+  {
+    "id": "inv_004",
+    "location": "port_singapore",
+    "product_type": "refined",
+    "capacity_bbl": 6000000,
+    "current_stock_bbl": 4500000,
+    "utilization_pct": 75.0,
+    "days_of_supply": 25,
+    "reorder_threshold_bbl": 2000000,
+    "status": "normal",
+    "last_updated": "2026-07-21T06:00:00Z"
+  },
+  {
+    "id": "inv_005",
+    "location": "port_mumbai",
+    "product_type": "crude",
+    "capacity_bbl": 4000000,
+    "current_stock_bbl": 1200000,
+    "utilization_pct": 30.0,
+    "days_of_supply": 6,
+    "reorder_threshold_bbl": 1500000,
+    "status": "critical",
+    "last_updated": "2026-07-21T06:00:00Z"
+  },
+  {
+    "id": "inv_006",
+    "location": "port_fujairah",
+    "product_type": "crude",
+    "capacity_bbl": 7000000,
+    "current_stock_bbl": 5600000,
+    "utilization_pct": 80.0,
+    "days_of_supply": 30,
+    "reorder_threshold_bbl": 2000000,
+    "status": "normal",
+    "last_updated": "2026-07-21T06:00:00Z"
+  }
+]

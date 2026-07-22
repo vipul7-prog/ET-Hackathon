@@ -1,0 +1,72 @@
+[
+  {
+    "id": "rec_001",
+    "priority": "critical",
+    "category": "procurement",
+    "title": "Emergency Crude Procurement — Mumbai",
+    "description": "Mumbai inventory at 6 days of supply. Recommend emergency spot purchase of 500,000 bbl from Gulf Refinery Co (Fujairah) via express tanker.",
+    "action_type": "procure",
+    "target_entity": "sup_006",
+    "estimated_cost_usd": 42500000,
+    "confidence_score": 0.94,
+    "status": "pending",
+    "generated_at": "2026-07-21T05:30:00Z",
+    "expires_at": "2026-07-22T05:30:00Z"
+  },
+  {
+    "id": "rec_002",
+    "priority": "high",
+    "category": "rerouting",
+    "title": "Divert MT Pacific Harmony",
+    "description": "Reroute MT Pacific Harmony away from Typhoon Gaemi path. Recommend southern route via Philippines Sea, adding 2 days but avoiding the storm.",
+    "action_type": "reroute",
+    "target_entity": "ship_007",
+    "estimated_cost_usd": 180000,
+    "confidence_score": 0.91,
+    "status": "pending",
+    "generated_at": "2026-07-21T04:00:00Z",
+    "expires_at": "2026-07-21T16:00:00Z"
+  },
+  {
+    "id": "rec_003",
+    "priority": "high",
+    "category": "supplier",
+    "title": "Activate Backup Supplier — Replace Lagos EP",
+    "description": "Lagos Energy Partners output reduced 30%. Recommend activating Petrobras Offshore (Brazil) as backup supplier for European deliveries.",
+    "action_type": "switch_supplier",
+    "target_entity": "sup_005",
+    "estimated_cost_usd": 2100000,
+    "confidence_score": 0.87,
+    "status": "pending",
+    "generated_at": "2026-07-20T14:00:00Z",
+    "expires_at": "2026-07-23T14:00:00Z"
+  },
+  {
+    "id": "rec_004",
+    "priority": "medium",
+    "category": "hedging",
+    "title": "Increase Forward Contracts",
+    "description": "Oil volatility index at 28.4, above threshold. Recommend increasing forward contract coverage from 60% to 80% for Q4 2026 to lock in prices below $88/bbl.",
+    "action_type": "hedge",
+    "target_entity": null,
+    "estimated_cost_usd": 0,
+    "confidence_score": 0.78,
+    "status": "pending",
+    "generated_at": "2026-07-21T03:00:00Z",
+    "expires_at": "2026-07-28T03:00:00Z"
+  },
+  {
+    "id": "rec_005",
+    "priority": "medium",
+    "category": "inventory",
+    "title": "Pre-position Stock at Singapore",
+    "description": "Given rising typhoon risk in East Asia, recommend building strategic buffer at Singapore hub (currently at 75% utilization, room for 1.5M bbl).",
+    "action_type": "stockpile",
+    "target_entity": "inv_004",
+    "estimated_cost_usd": 127500000,
+    "confidence_score": 0.82,
+    "status": "approved",
+    "generated_at": "2026-07-19T08:00:00Z",
+    "expires_at": "2026-07-26T08:00:00Z"
+  }
+]

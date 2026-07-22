@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tl_001",
+    "timestamp": "2026-07-21T05:30:00Z",
+    "type": "alert",
+    "severity": "critical",
+    "title": "Mumbai inventory drops to critical",
+    "description": "Jawaharlal Nehru Port crude inventory fell below safety threshold (6 days of supply remaining).",
+    "related_entity_id": "inv_005",
+    "icon": "alert-triangle"
+  },
+  {
+    "id": "tl_002",
+    "timestamp": "2026-07-21T04:00:00Z",
+    "type": "weather",
+    "severity": "critical",
+    "title": "Typhoon Gaemi enters shipping lane",
+    "description": "Category 4 typhoon now on track to cross the Singapore-Shanghai corridor within 48 hours.",
+    "related_entity_id": "evt_001",
+    "icon": "cloud-lightning"
+  },
+  {
+    "id": "tl_003",
+    "timestamp": "2026-07-20T18:00:00Z",
+    "type": "shipping",
+    "severity": "high",
+    "title": "MT Lagos Star reports 5-day delay",
+    "description": "Vessel rerouted to avoid piracy zone in Gulf of Guinea. ETA pushed to August 5.",
+    "related_entity_id": "ship_005",
+    "icon": "ship"
+  },
+  {
+    "id": "tl_004",
+    "timestamp": "2026-07-20T12:00:00Z",
+    "type": "geopolitical",
+    "severity": "high",
+    "title": "MT Siberian Dawn still anchored (Day 16)",
+    "description": "Sanctions-related insurance issues continue to prevent the vessel from proceeding to Mumbai.",
+    "related_entity_id": "ship_006",
+    "icon": "anchor"
+  },
+  {
+    "id": "tl_005",
+    "timestamp": "2026-07-20T06:00:00Z",
+    "type": "infrastructure",
+    "severity": "medium",
+    "title": "Rotterdam port strike begins",
+    "description": "Port workers union begins 48-hour work stoppage. 5 tankers in discharge queue.",
+    "related_entity_id": "evt_004",
+    "icon": "hard-hat"
+  },
+  {
+    "id": "tl_006",
+    "timestamp": "2026-07-19T14:00:00Z",
+    "type": "market",
+    "severity": "medium",
+    "title": "Brent crude crosses $87/bbl",
+    "description": "Prices driven by Middle East tensions and Red Sea rerouting costs. Highest level in 6 weeks.",
+    "related_entity_id": null,
+    "icon": "trending-up"
+  },
+  {
+    "id": "tl_007",
+    "timestamp": "2026-07-19T10:00:00Z",
+    "type": "supplier",
+    "severity": "low",
+    "title": "Lagos EP reduces output for maintenance",
+    "description": "Lagos Energy Partners temporarily reducing output by 30% for scheduled pipeline maintenance.",
+    "related_entity_id": "sup_004",
+    "icon": "wrench"
+  },
+  {
+    "id": "tl_008",
+    "timestamp": "2026-07-18T08:00:00Z",
+    "type": "shipping",
+    "severity": "low",
+    "title": "MT Celestial Voyager departs Ras Tanura",
+    "description": "VLCC loaded with 2M barrels bound for Shanghai. ETA August 2.",
+    "related_entity_id": "ship_001",
+    "icon": "navigation"
+  },
+  {
+    "id": "tl_009",
+    "timestamp": "2026-07-17T16:00:00Z",
+    "type": "ai_recommendation",
+    "severity": "medium",
+    "title": "AI recommends diversifying India supply",
+    "description": "System flagged over-reliance on Saudi Arabia-India route given rising Arabian Sea weather risk.",
+    "related_entity_id": null,
+    "icon": "brain"
+  },
+  {
+    "id": "tl_010",
+    "timestamp": "2026-07-16T09:00:00Z",
+    "type": "simulation",
+    "severity": "low",
+    "title": "Simulation completed: Hormuz Blockade",
+    "description": "User ran Strait of Hormuz blockade scenario. Results: 18.5% capacity loss, $12/bbl price impact.",
+    "related_entity_id": "stmpl_001",
+    "icon": "play-circle"
+  }
+]

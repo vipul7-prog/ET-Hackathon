@@ -1,0 +1,36 @@
+{
+  "supply_demand": [
+    { "date": "2026-07-01", "supply_bpd": 970000, "demand_bpd": 920000 },
+    { "date": "2026-07-02", "supply_bpd": 965000, "demand_bpd": 925000 },
+    { "date": "2026-07-03", "supply_bpd": 960000, "demand_bpd": 928000 },
+    { "date": "2026-07-07", "supply_bpd": 955000, "demand_bpd": 935000 },
+    { "date": "2026-07-08", "supply_bpd": 948000, "demand_bpd": 940000 },
+    { "date": "2026-07-09", "supply_bpd": 940000, "demand_bpd": 942000 },
+    { "date": "2026-07-10", "supply_bpd": 935000, "demand_bpd": 945000 },
+    { "date": "2026-07-11", "supply_bpd": 938000, "demand_bpd": 948000 },
+    { "date": "2026-07-14", "supply_bpd": 930000, "demand_bpd": 950000 },
+    { "date": "2026-07-15", "supply_bpd": 928000, "demand_bpd": 952000 },
+    { "date": "2026-07-16", "supply_bpd": 925000, "demand_bpd": 955000 },
+    { "date": "2026-07-17", "supply_bpd": 920000, "demand_bpd": 958000 },
+    { "date": "2026-07-18", "supply_bpd": 915000, "demand_bpd": 960000 },
+    { "date": "2026-07-21", "supply_bpd": 905000, "demand_bpd": 962000 }
+  ],
+  "capacity_by_region": [
+    { "region": "Middle East", "capacity_pct": 88, "color": "#ef4444" },
+    { "region": "North America", "capacity_pct": 78, "color": "#3b82f6" },
+    { "region": "Europe", "capacity_pct": 72, "color": "#8b5cf6" },
+    { "region": "Asia Pacific", "capacity_pct": 65, "color": "#f59e0b" },
+    { "region": "Africa", "capacity_pct": 55, "color": "#10b981" },
+    { "region": "South America", "capacity_pct": 70, "color": "#06b6d4" }
+  ],
+  "supplier_reliability": [
+    { "supplier_id": "sup_008", "name": "Equinor North Sea", "score": 0.97 },
+    { "supplier_id": "sup_001", "name": "Apex Energy Corp", "score": 0.95 },
+    { "supplier_id": "sup_006", "name": "Gulf Refinery Co", "score": 0.94 },
+    { "supplier_id": "sup_002", "name": "Saudi Aramco Terminal", "score": 0.92 },
+    { "supplier_id": "sup_005", "name": "Petrobras Offshore", "score": 0.89 },
+    { "supplier_id": "sup_007", "name": "Basra Oil Terminal", "score": 0.76 },
+    { "supplier_id": "sup_004", "name": "Lagos Energy Partners", "score": 0.71 },
+    { "supplier_id": "sup_003", "name": "NovaSib Petroleum", "score": 0.58 }
+  ]
+}
